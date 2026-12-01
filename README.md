@@ -21,12 +21,6 @@
 - 📚 CS undergrad at KIIT, class of 2028
 - 🐾 Open to backend/distributed systems and ML engineering internships
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chilli-garlic-momo&show_icons=true&count_private=true&hide_rank=true&theme=swift" alt="GitHub stats" />
-  &nbsp;&nbsp;
-  <img src="https://streak-stats.demolab.com/?user=chilli-garlic-momo&theme=swift" alt="GitHub streak" />
-</p>
-
 <div align="center">
 
 ## Projects
@@ -52,21 +46,6 @@
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
     </td>
   </tr>
-  <!-- <tr>
-    <td width="50%" valign="top" style="border: 1px solid #30363d; padding: 12px;">
-      <b><a href="https://github.com/chilli-garlic-momo/Devils-Advocate-AI">Devil's Advocate AI</a></b><br>
-      an adversarial multi-agent debate system (Planner, Research, Bull, Bear, Judge, Memory agents) that argues both sides of a claim and tracks reasoning in a persistent argument graph. FastAPI REST backend with session recovery, React/TypeScript frontend.<br>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
-    </td>
-    <td width="50%" valign="top" style="border: 1px solid #30363d; padding: 12px;">
-      <b><a href="https://github.com/chilli-garlic-momo/PanicMarket">PanicMarket</a></b><br>
-      a distributed load-testing platform for trading infrastructure in Rust and Go, built to stress-test order-matching systems. Includes shadow orderbook correctness validation and a composite scoring formula for evaluating system resilience under load.<br>
-      <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" alt="Rust" />
-      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go" />
-    </td>
-  </tr> -->
   <tr>
     <td width="50%" valign="top" style="border: 1px solid #30363d; padding: 12px;">
       <b><a href="https://github.com/chilli-garlic-momo/NicoteX">NicoteX</a></b><br>
@@ -82,6 +61,21 @@
       <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white" alt="C#" />
     </td>
   </tr>
+  <!-- <tr>
+    <td width="50%" valign="top" style="border: 1px solid #30363d; padding: 12px;">
+      <b><a href="https://github.com/chilli-garlic-momo/Devils-Advocate-AI">Devil's Advocate AI</a></b><br>
+      an adversarial multi-agent debate system (Planner, Research, Bull, Bear, Judge, Memory agents) that argues both sides of a claim and tracks reasoning in a persistent argument graph. FastAPI REST backend with session recovery, React/TypeScript frontend.<br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+    </td>
+    <td width="50%" valign="top" style="border: 1px solid #30363d; padding: 12px;">
+      <b><a href="https://github.com/chilli-garlic-momo/PanicMarket">PanicMarket</a></b><br>
+      a distributed load-testing platform for trading infrastructure in Rust and Go, built to stress-test order-matching systems. Includes shadow orderbook correctness validation and a composite scoring formula for evaluating system resilience under load.<br>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" alt="Rust" />
+      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go" />
+    </td>
+  </tr> -->
 </table>
 
 </div>
@@ -96,7 +90,6 @@
 <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
 <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white" alt="C#" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" alt="SQL" />
 
 **Frameworks & Libraries:**
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
@@ -108,7 +101,6 @@
 **Systems & Concepts:**
 <img src="https://img.shields.io/badge/Raft%20Consensus-000000?style=flat&logo=consul&logoColor=white" alt="Raft Consensus" />
 <img src="https://img.shields.io/badge/RAG-8B5CF6?style=flat&logo=readthedocs&logoColor=white" alt="RAG" />
-<img src="https://img.shields.io/badge/Knowledge%20Graphs-0F9D58?style=flat&logo=neo4j&logoColor=white" alt="Knowledge Graphs" />
 <img src="https://img.shields.io/badge/Multi--Agent-1E88E5?style=flat&logo=googlegemini&logoColor=white" alt="Multi-Agent Pipelines" />
 
 **Dev Tools:**
@@ -125,7 +117,7 @@
 
 | Distributed Systems | ML & AI | Competitive Builds | Game Dev |
 |---|---|---|---|
-| • Raft consensus KV store<br>• Consistent hashing<br>• gRPC/Protobuf | • Multi-agent LLaMA 3.1<br>• Adversarial debate system<br>• Autoencoder fraud detection | • MumbaiHacks 2025 top 500<br>• Load testing platform | • Unity/WebGL maze game<br>• AI Director system |
+| • Raft consensus KV store<br>• Consistent hashing<br>• gRPC/Protobuf | • Multi-agent LLaMA 3.1<br>• Autoencoder fraud detection | • MumbaiHacks 2025 top 500<br>• Silicon Labs IoT Challenge | • Unity/WebGL maze game<br>• AI Director system<br>• Cat Heist (GitHub Actions) |
 
 </div>
 
@@ -139,7 +131,6 @@
 
 </div>
 
-## 🐾 cat heist
 <!-- CAT_HEIST:START -->
 <div align="center">
 
